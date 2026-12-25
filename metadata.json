@@ -1,0 +1,6 @@
+{
+  "name": "AI Project Memory & Control Center",
+  "description": "Bảng thống kê, nghiên cứu và trung tâm quản lý vòng đời các ứng dụng tạo bằng AI (AIPMCC) theo quy trình SOP local-first.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
